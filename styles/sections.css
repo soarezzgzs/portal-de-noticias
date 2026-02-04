@@ -122,3 +122,43 @@ aside {
         object-fit: cover;
     }
 }
+
+@media (width < 80em) {
+    #featured {
+        grid-auto-flow: row;
+        grid-area: featured;
+    }
+    #weekly {
+        grid-area: weekly;
+    }
+    #ai {
+        grid-area: ai;
+    }
+
+    aside {
+        grid-area: aside;
+    }
+
+
+    #featured > div {
+        grid-template-columns: 1fr;
+    }
+
+    #ai article,
+    #more article {
+        grid-auto-flow: row;
+    }
+
+    #ai img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #weekly > div {
+        grid-template-columns: 1fr;
+    }
+    
+    #weekly img {
+        height: auto;
+    }
+}

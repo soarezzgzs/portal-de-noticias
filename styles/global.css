@@ -27,6 +27,12 @@ body {
     font: var(--text);
     color: var(--text-color-primary);
     background-color: var(--bg-color);
+    overflow-x: hidden;
+}
+
+html {
+    overflow-x: hidden;
+
 }
 
 a{
@@ -75,4 +81,33 @@ main {
     letter-spacing: 0.04em;
     color: var(--text-color-primary);
     box-shadow: 0px 4px 16px rgba(2, 6, 23, 0.251);
+}
+
+.desktop-only {
+    display: none;
+}
+
+@media (width >= 80em) {
+    .desktop-only {
+        display: inherit;
+    }
+}
+
+.grid-mobile {
+    display: grid;
+    grid-template-columns: 3;
+    grid-template-rows: 4;
+}
+
+@media (width < 80em) {
+     main {
+         grid-template-columns: 1fr;
+         row-gap: 48px;
+         grid-template-areas: 
+         "featured"
+         "weekly"
+         "ai"
+         "aside";
+    }
+
 }

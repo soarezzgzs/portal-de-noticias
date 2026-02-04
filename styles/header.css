@@ -23,3 +23,18 @@
     border-inline: none;
     justify-content: space-between;
 }
+
+@media (width < 80em) {
+    header nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 2rem;
+    }
+}
+
+@media (width <= 320px) {
+    header nav {
+        gap: 1rem;
+    }
+}
